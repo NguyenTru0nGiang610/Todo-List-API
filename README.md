@@ -15,7 +15,6 @@ A clean, beginner-friendly Todo List REST API built with Go, Gin, MySQL, `databa
 - Pagination, filtering, and sorting
 - Request validation
 - Consistent JSON error responses
-- Clean modular architecture without GORM or Docker
 
 ## Tech Stack
 
